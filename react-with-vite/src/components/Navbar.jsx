@@ -96,6 +96,7 @@ export default function Navbar({ activeSection, theme, toggleTheme }) {
 
             {/* Right actions */}
             <div className="hidden sm:flex items-center gap-2.5">
+              <a href="/roadmap" className="text-xs font-semibold text-[var(--text-muted)] hover:text-[var(--text-heading)]">Roadmap</a>
               {/* Theme Toggle Button */}
               <button
                 onClick={toggleTheme}
@@ -166,6 +167,7 @@ export default function Navbar({ activeSection, theme, toggleTheme }) {
               ))}
 
               <div className="pt-3 mt-2 border-t border-[var(--card-border)] flex flex-col gap-2">
+                <a href="/roadmap" className="px-4 py-2 text-sm font-medium text-[var(--text-muted)]">বাংলা রোডম্যাপ</a>
                 <button
                   onClick={() => {
                     setMobileMenuOpen(false);
