@@ -1,10 +1,14 @@
-import { StrictMode } from 'react'
+import { lazy, StrictMode, Suspense } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import App from './App.jsx'
+
+const isRoadmap = window.location.pathname.replace(/\/$/, '') === '/roadmap'
+export const Page = isRoadmap
+  ? lazy(() => import('./components/RoadmapApp.jsx'))
+  : lazy(() => import('./App.jsx'))
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <App />
+    <Suspense fallback={null}><Page /></Suspense>
   </StrictMode>,
 )
