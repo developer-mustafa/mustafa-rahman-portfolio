@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { createPortal } from "react-dom";
 import { motion, AnimatePresence } from "motion/react";
-import { X, ExternalLink, CheckCircle2, Layers, Cpu } from "lucide-react";
+import { X, CheckCircle2, Layers, Cpu } from "lucide-react";
 import { GithubIcon } from "./BrandIcons";
 
 export default function ProjectModal({ project, isOpen, onClose }) {
@@ -120,26 +120,19 @@ export default function ProjectModal({ project, isOpen, onClose }) {
             {/* Verified actions */}
             <div className="mt-8 pt-6 border-t border-[var(--card-inner-border)] flex flex-wrap gap-3">
               {project.website && (
-                <a
-                  href={project.website}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 dark:hover:bg-emerald-400 text-white dark:text-black font-semibold text-xs transition-colors"
+                <span
+                  className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-500 text-white dark:text-black font-semibold text-xs cursor-default"
                 >
                   <span>Visit Live Platform</span>
-                  <ExternalLink size={14} />
-                </a>
+                </span>
               )}
               {project.github && (
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-5 py-2.5 rounded-xl glass-panel hover:bg-black/5 dark:hover:bg-white/10 text-[var(--text-heading)] font-medium text-xs transition-colors"
+                <div
+                  className="flex items-center gap-2 px-5 py-2.5 rounded-xl glass-panel text-[var(--text-heading)] font-medium text-xs cursor-default select-none"
                 >
                   <GithubIcon size={14} />
                   <span>GitHub Repository</span>
-                </a>
+                </div>
               )}
             </div>
           </motion.div>

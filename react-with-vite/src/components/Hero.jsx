@@ -131,36 +131,27 @@ export default function Hero() {
 
               {/* Social Icon Links */}
               <div className="flex items-center gap-2 pl-1">
-                <a
-                  href={personalProfile.social.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="GitHub Profile"
-                  className="p-2.5 rounded-lg text-[var(--text-dim)] hover:text-[var(--text-heading)] glass-panel hover:border-emerald-500/40 transition-all"
+                <span
+                  aria-hidden="true"
+                  className="p-2.5 rounded-lg text-[var(--text-dim)] glass-panel cursor-default select-none"
                   title="GitHub: developer-mustafa"
                 >
                   <GithubIcon size={17} />
-                </a>
-                <a
-                  href={personalProfile.social.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="LinkedIn Profile"
-                  className="p-2.5 rounded-lg text-[var(--text-dim)] hover:text-[var(--text-heading)] glass-panel hover:border-emerald-500/40 transition-all"
+                </span>
+                <span
+                  aria-hidden="true"
+                  className="p-2.5 rounded-lg text-[var(--text-dim)] glass-panel cursor-default select-none"
                   title="LinkedIn: developer-mustafa"
                 >
                   <LinkedinIcon size={17} />
-                </a>
-                <a
-                  href={personalProfile.social.website}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Personal Website"
-                  className="p-2.5 rounded-lg text-[var(--text-dim)] hover:text-[var(--text-heading)] glass-panel hover:border-emerald-500/40 transition-all"
+                </span>
+                <span
+                  aria-hidden="true"
+                  className="p-2.5 rounded-lg text-[var(--text-dim)] glass-panel cursor-default select-none"
                   title="Website: mustafaofficial.com"
                 >
                   <Globe size={17} />
-                </a>
+                </span>
                 <a
                   href={personalProfile.social.whatsapp}
                   target="_blank"

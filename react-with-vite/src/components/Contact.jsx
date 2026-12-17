@@ -216,59 +216,44 @@ export default function Contact() {
                     </div>
                   </div>
 
-                  <a
-                    href={personalProfile.social.website}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2.5 p-2.5 rounded-xl card-inner-item hover:border-cyan-500/40 hover:bg-cyan-500/5 transition-all group min-w-0"
-                  >
-                    <div className="w-8 h-8 rounded-lg bg-cyan-500/15 flex items-center justify-center text-cyan-500 group-hover:bg-cyan-500 group-hover:text-white dark:group-hover:text-black transition-colors shrink-0">
+                  <div className="flex items-center gap-2.5 p-2.5 rounded-xl card-inner-item min-w-0">
+                    <div className="w-8 h-8 rounded-lg bg-cyan-500/15 flex items-center justify-center text-cyan-500 shrink-0">
                       <Globe size={16} />
                     </div>
                     <div className="overflow-hidden min-w-0 flex-1">
                       <span className="text-[10px] text-[var(--text-dim)] uppercase font-semibold font-mono block">Website</span>
-                      <p className="text-xs font-medium text-[var(--text-heading)] group-hover:text-cyan-500 transition-colors truncate">
+                      <p className="text-xs font-medium text-[var(--text-heading)] truncate">
                         mustafaofficial.com
                       </p>
                     </div>
-                  </a>
+                  </div>
                 </div>
 
                 {/* 2-Column Grid: LinkedIn & GitHub */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                  <a
-                    href={personalProfile.social.linkedin}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2.5 p-2.5 rounded-xl card-inner-item hover:border-blue-500/40 hover:bg-blue-500/5 transition-all group min-w-0"
-                  >
-                    <div className="w-8 h-8 rounded-lg bg-blue-500/15 flex items-center justify-center text-blue-500 group-hover:bg-blue-500 group-hover:text-white dark:group-hover:text-black transition-colors shrink-0">
+                  <div className="flex items-center gap-2.5 p-2.5 rounded-xl card-inner-item min-w-0">
+                    <div className="w-8 h-8 rounded-lg bg-blue-500/15 flex items-center justify-center text-blue-500 shrink-0">
                       <LinkedinIcon size={16} />
                     </div>
                     <div className="overflow-hidden min-w-0 flex-1">
                       <span className="text-[10px] text-[var(--text-dim)] uppercase font-semibold font-mono block">LinkedIn</span>
-                      <p className="text-xs font-medium text-[var(--text-heading)] group-hover:text-blue-500 transition-colors truncate">
+                      <p className="text-xs font-medium text-[var(--text-heading)] truncate">
                         in/developer-mustafa
                       </p>
                     </div>
-                  </a>
+                  </div>
 
-                  <a
-                    href={personalProfile.social.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2.5 p-2.5 rounded-xl card-inner-item hover:border-emerald-500/40 hover:bg-emerald-500/5 transition-all group min-w-0"
-                  >
-                    <div className="w-8 h-8 rounded-lg bg-slate-800 dark:bg-zinc-800 flex items-center justify-center text-white group-hover:bg-emerald-500 group-hover:text-white dark:group-hover:text-black transition-colors shrink-0">
+                  <div className="flex items-center gap-2.5 p-2.5 rounded-xl card-inner-item min-w-0">
+                    <div className="w-8 h-8 rounded-lg bg-slate-800 dark:bg-zinc-800 flex items-center justify-center text-white shrink-0">
                       <GithubIcon size={16} />
                     </div>
                     <div className="overflow-hidden min-w-0 flex-1">
                       <span className="text-[10px] text-[var(--text-dim)] uppercase font-semibold font-mono block">GitHub</span>
-                      <p className="text-xs font-medium text-[var(--text-heading)] group-hover:text-emerald-500 transition-colors truncate">
+                      <p className="text-xs font-medium text-[var(--text-heading)] truncate">
                         developer-mustafa
                       </p>
                     </div>
-                  </a>
+                  </div>
                 </div>
               </div>
             </div>

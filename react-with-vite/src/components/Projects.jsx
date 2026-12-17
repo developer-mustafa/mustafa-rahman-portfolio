@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { motion } from "motion/react";
 import {
-  ExternalLink,
   ArrowUpRight,
   Info
 } from "lucide-react";
@@ -223,15 +222,11 @@ export default function Projects() {
                 <div className="mt-6 pt-4 border-t border-[var(--card-inner-border)] flex items-center justify-between gap-3">
                   <div className="flex items-center gap-2">
                   {project.website ? (
-                    <a
-                      href={project.website}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-500 text-white dark:text-black hover:bg-emerald-600 dark:hover:bg-emerald-400 transition-colors shadow-sm"
-                    >
-                      <span>Live Site</span>
-                      <ExternalLink size={12} />
-                    </a>
+                  <span
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-500 text-white dark:text-black shadow-sm cursor-default"
+                  >
+                    <span>Live Site</span>
+                  </span>
                   ) : (
                     <button
                       onClick={() => setSelectedProject(project)}
@@ -242,15 +237,12 @@ export default function Projects() {
                   )}
 
                   {project.github ? (
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium text-[var(--text-muted)] hover:text-[var(--text-heading)] hover:bg-black/5 dark:hover:bg-white/10 border border-[var(--card-border)] transition-colors"
+                    <span
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium text-[var(--text-muted)] border border-[var(--card-border)] cursor-default select-none"
                     >
                       <GithubIcon size={12} />
                       <span>GitHub</span>
-                    </a>
+                    </span>
                   ) : (
                     <span className="text-[11px] text-[var(--text-dim)] font-mono px-2 py-1">
                       Private / Internal

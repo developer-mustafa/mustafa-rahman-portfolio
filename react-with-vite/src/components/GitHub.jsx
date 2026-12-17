@@ -1,7 +1,6 @@
 import { motion } from "motion/react";
 import {
   FolderGit2,
-  ExternalLink,
   Terminal
 } from "lucide-react";
 import { GithubIcon } from "./BrandIcons";
@@ -75,14 +74,11 @@ export default function GitHub() {
                   <h3 className="text-base font-bold text-[var(--text-heading)]">
                     {personalProfile.name}
                   </h3>
-                  <a
-                    href={personalProfile.social.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-xs text-emerald-600 dark:text-emerald-400 hover:underline font-mono"
+                  <span
+                    className="text-xs text-emerald-600 dark:text-emerald-400 font-mono"
                   >
                     @developer-mustafa
-                  </a>
+                  </span>
                 </div>
               </div>
 
@@ -110,39 +106,31 @@ export default function GitHub() {
             </div>
 
             <div className="mt-6 pt-4 border-t border-[var(--card-inner-border)]">
-              <a
-                href={personalProfile.social.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500 text-emerald-700 dark:text-emerald-300 hover:text-white dark:hover:text-black font-semibold text-xs border border-emerald-500/25 transition-colors font-mono"
+              <div
+                className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 font-semibold text-xs border border-emerald-500/25 font-mono cursor-default select-none"
               >
                 <span>Visit GitHub Profile</span>
-                <ExternalLink size={13} />
-              </a>
+              </div>
             </div>
           </motion.div>
 
           {/* Repositories Showcase - 8 Cols */}
           <div className="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
             {verifiedRepositories.map((repo, idx) => (
-              <motion.a
+              <motion.div
                 key={repo.name}
-                href={repo.url}
-                target="_blank"
-                rel="noopener noreferrer"
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: idx * 0.08 }}
-                className="glass-panel p-5 rounded-xl hover:border-emerald-500/35 transition-all flex flex-col justify-between group"
+                className="glass-panel p-5 rounded-xl transition-all flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between text-xs text-[var(--text-dim)] mb-2">
-                    <span className="font-mono text-emerald-600 dark:text-emerald-400 font-semibold group-hover:underline flex items-center gap-1.5">
+                    <span className="font-mono text-emerald-600 dark:text-emerald-400 font-semibold flex items-center gap-1.5">
                       <FolderGit2 size={13} />
                       {repo.name}
                     </span>
-                    <ExternalLink size={13} className="opacity-0 group-hover:opacity-100 transition-opacity text-emerald-500" />
                   </div>
                   <p className="text-xs text-[var(--text-muted)] leading-relaxed mt-1">
                     {repo.description}
@@ -158,7 +146,7 @@ export default function GitHub() {
                     {repo.tech}
                   </span>
                 </div>
-              </motion.a>
+              </motion.div>
             ))}
           </div>
         </div>

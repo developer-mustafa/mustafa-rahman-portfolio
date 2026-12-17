@@ -45,36 +45,27 @@ export default function Footer() {
             </div>
 
             <div className="flex items-center gap-3 pt-2">
-              <a
-                href={personalProfile.social.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub Profile"
-                className="p-2 rounded-lg card-inner-item text-[var(--text-dim)] hover:text-[var(--text-heading)] hover:border-emerald-500/40 transition-colors"
+              <span
+                aria-hidden="true"
+                className="p-2 rounded-lg card-inner-item text-[var(--text-dim)] cursor-default select-none"
                 title="GitHub: developer-mustafa"
               >
                 <GithubIcon size={16} />
-              </a>
-              <a
-                href={personalProfile.social.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn Profile"
-                className="p-2 rounded-lg card-inner-item text-[var(--text-dim)] hover:text-[var(--text-heading)] hover:border-emerald-500/40 transition-colors"
+              </span>
+              <span
+                aria-hidden="true"
+                className="p-2 rounded-lg card-inner-item text-[var(--text-dim)] cursor-default select-none"
                 title="LinkedIn: developer-mustafa"
               >
                 <LinkedinIcon size={16} />
-              </a>
-              <a
-                href={personalProfile.social.website}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Personal Website"
-                className="p-2 rounded-lg card-inner-item text-[var(--text-dim)] hover:text-[var(--text-heading)] hover:border-emerald-500/40 transition-colors"
+              </span>
+              <span
+                aria-hidden="true"
+                className="p-2 rounded-lg card-inner-item text-[var(--text-dim)] cursor-default select-none"
                 title="Website: mustafaofficial.com"
               >
                 <Globe size={16} />
-              </a>
+              </span>
               <a
                 href={`mailto:${personalProfile.social.email}`}
                 aria-label="Direct Email"
