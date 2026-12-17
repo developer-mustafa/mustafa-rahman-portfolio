@@ -48,14 +48,14 @@ export default function Footer() {
               <span
                 aria-hidden="true"
                 className="p-2 rounded-lg card-inner-item text-[var(--text-dim)] cursor-default select-none"
-                title="GitHub: developer-mustafa"
+                title="GitHub Profile"
               >
                 <GithubIcon size={16} />
               </span>
               <span
                 aria-hidden="true"
                 className="p-2 rounded-lg card-inner-item text-[var(--text-dim)] cursor-default select-none"
-                title="LinkedIn: developer-mustafa"
+                title="LinkedIn Profile"
               >
                 <LinkedinIcon size={16} />
               </span>

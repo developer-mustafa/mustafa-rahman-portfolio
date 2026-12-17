@@ -77,7 +77,7 @@ export default function GitHub() {
                   <span
                     className="text-xs text-emerald-600 dark:text-emerald-400 font-mono"
                   >
-                    @developer-mustafa
+                    GitHub Profile
                   </span>
                 </div>
               </div>

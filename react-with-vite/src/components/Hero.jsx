@@ -134,14 +134,14 @@ export default function Hero() {
                 <span
                   aria-hidden="true"
                   className="p-2.5 rounded-lg text-[var(--text-dim)] glass-panel cursor-default select-none"
-                  title="GitHub: developer-mustafa"
+                  title="GitHub Profile"
                 >
                   <GithubIcon size={17} />
                 </span>
                 <span
                   aria-hidden="true"
                   className="p-2.5 rounded-lg text-[var(--text-dim)] glass-panel cursor-default select-none"
-                  title="LinkedIn: developer-mustafa"
+                  title="LinkedIn Profile"
                 >
                   <LinkedinIcon size={17} />
                 </span>

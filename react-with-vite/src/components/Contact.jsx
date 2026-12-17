@@ -238,7 +238,7 @@ export default function Contact() {
                     <div className="overflow-hidden min-w-0 flex-1">
                       <span className="text-[10px] text-[var(--text-dim)] uppercase font-semibold font-mono block">LinkedIn</span>
                       <p className="text-xs font-medium text-[var(--text-heading)] truncate">
-                        in/developer-mustafa
+                        LinkedIn Profile
                       </p>
                     </div>
                   </div>
@@ -250,7 +250,7 @@ export default function Contact() {
                     <div className="overflow-hidden min-w-0 flex-1">
                       <span className="text-[10px] text-[var(--text-dim)] uppercase font-semibold font-mono block">GitHub</span>
                       <p className="text-xs font-medium text-[var(--text-heading)] truncate">
-                        developer-mustafa
+                        GitHub Profile
                       </p>
                     </div>
                   </div>
